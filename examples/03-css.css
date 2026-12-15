@@ -1,0 +1,20 @@
+[role="tablist"] {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  border-bottom: 2px solid #30363d;
+}
+
+[role="tab"] {
+  color: inherit;
+  background: none;
+  border-radius: 10px 10px 0 0;
+}
+
+[role="tab"][aria-selected="true"] {
+  color: #79c0ff;
+  box-shadow: inset 0 -3px #79c0ff;
+}
+
+[role="tabpanel"] { padding: 18px 20px; }
+:focus-visible { outline: 3px solid #ffcf5c; outline-offset: -3px; }

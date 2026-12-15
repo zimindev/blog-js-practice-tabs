@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Practice: Accessible Tabs with Arrow Keys | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/javascript-practice-accessible-tabs/">
+  <style>
+    /* demo page: background, font and form controls */
+    :root { color-scheme: dark; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+    a { color: #79c0ff; }
+    code { padding: 2px 6px; background: #21262d; border-radius: 5px; }
+    button { padding: 11px 20px; font: inherit; color: #fff; background: #1f6feb; border: 0; border-radius: 10px; cursor: pointer; }
+    input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"]), select, textarea { padding: 10px 12px; font: inherit; border: 2px solid #484f58; border-radius: 10px; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tabs">
+  <div role="tablist" aria-label="About the product">
+    <button role="tab" id="tab-about" aria-controls="about" aria-selected="true">About</button>
+    <button role="tab" id="tab-delivery" aria-controls="delivery" aria-selected="false" tabindex="-1">Delivery</button>
+    <button role="tab" id="tab-reviews" aria-controls="reviews" aria-selected="false" tabindex="-1">Reviews</button>
+  </div>
+
+  <section role="tabpanel" id="about" aria-labelledby="tab-about" tabindex="0">
+    <p>Light shoes for running every day.</p>
+  </section>
+  <section role="tabpanel" id="delivery" aria-labelledby="tab-delivery" tabindex="0" hidden>
+    <p>One or two days. Free from $50.</p>
+  </section>
+  <section role="tabpanel" id="reviews" aria-labelledby="tab-reviews" tabindex="0" hidden>
+    <p>Olena: "I ran my first ten kilometres!"</p>
+  </section>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
